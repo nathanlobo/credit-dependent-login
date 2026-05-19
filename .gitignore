@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / dll files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+.Python
+build/
+dist/
+venv/
+env/
+.vscode/
+main.spec
+localpycs/
+# OS generated files
+.DS_Store
+.Trashes
+ehthumbs.db
+Thumbs.db
