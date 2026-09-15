@@ -4,18 +4,12 @@ import threading
 
 def main():
     db = Database()
-
     def on_login(user_id):
-        pass  # Maybe update tray
-
+        pass
     def on_logout():
         pass
-
     tray = SystemTray(db, on_login, on_logout, None)
-
-    # Show login on start
     threading.Thread(target=show_initial_login, args=(db, tray)).start()
-
     tray.run()
 
 def show_initial_login(db, tray):
